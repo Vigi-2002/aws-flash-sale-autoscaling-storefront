@@ -241,18 +241,5 @@ The two NAT Gateways and the ALB are the main hourly charges, and they keep bill
     └── screenshots/          # evidence for each stage (account IDs and usernames redacted)
 ```
 
-## Run it yourself
 
-1. Follow the guided project NextWork drafted for this brief: [Build a Sale-Proof EC2 Storefront](https://nextwork.ai/projects/bd7e8c8d-364c-4fc0-859f-3f33f35204a8).
-2. Use [`scripts/user-data.sh`](scripts/user-data.sh) as the launch template user data (paste it as plain text; do not tick the base64 box).
-3. Test with `.\scripts\Test-Storefront.ps1 -Endpoint <your-alb-dns-name>`.
-4. Run the load test with `powershell -ExecutionPolicy Bypass -File .\scripts\load-test.ps1 -Endpoint <your-alb-dns-name>`.
-5. **Clean up when finished** to avoid ongoing charges.
-
-## Credits
-
-I defined the problem statement (a storefront that stays up through a flash sale) and had [NextWork](https://nextwork.ai) draft a custom guided project around it. NextWork drafted the step-by-step build plan and the bootstrap script. I built the environment myself in AWS, chose to run it in Mumbai, debugged the issues in the [troubleshooting log](#troubleshooting-log), wrote the testing scripts, captured the evidence and wrote this documentation.
-
----
-
-**Author:** *Your Name* · [LinkedIn](https://www.linkedin.com/) · [Email](mailto:you@example.com)
+**Author:** *Vighnesh Ramoo* ·
